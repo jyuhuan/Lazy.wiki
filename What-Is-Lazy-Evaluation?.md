@@ -1,3 +1,6 @@
+## Motivation
+`//TODO`
+
 ## Example
 ```swift
 let names = ArraySeq.of("alice", "bob", "catherine")
